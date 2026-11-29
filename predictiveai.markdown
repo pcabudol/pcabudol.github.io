@@ -6,7 +6,7 @@ permalink: /applications/predictiveai/
 
 ## Predictive AI in Healthcare
 
-![Breast Cancer Imaging](/BreastCancerImaging.jpg)
+![Breast Cancer Imaging](/BreastCancerImaging.jpeg)
 
 Predictive AI uses machine learning to analyze mammograms and identify patterns that may indicate a patient's risk of developing breast cancer. For example, Mirai can estimate breast cancer risk within the next five years, helping medical professionals identify high-risk patients and recommend earlier or more frequent screenings.
 
