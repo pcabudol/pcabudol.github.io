@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Why It Matters
-permalink: /ethicallens/
+permalink: /EthicalLens/
 ---
 
 ![Ethical Lens](/ethicallenses.webp)
