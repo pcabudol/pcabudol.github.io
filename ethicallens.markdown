@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Why It Matters
+title: Ethical Lens
 permalink: /EthicalLens/
 ---
 
-![Ethical Lens](/ethicallenses.webp)
+
 
