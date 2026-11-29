@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: AI in Healthcare
-email: Justin Adjodha, Pirep Cabudol, Jasmin Vazquez
+email: Justin Adjodha, Pirep Cabudol, Shomari Oliver, Jasmin Vazquez
 description: >- # this means to ignore newlines until "baseurl:"
  Exploring the transformative role of artificial intelligence in healthcare through real-world applications, 
  technological advancements, and ethical considerations. A George Mason University student research project examining the benefits, 
