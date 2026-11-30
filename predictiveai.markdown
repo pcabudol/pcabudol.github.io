@@ -1,10 +1,8 @@
 ---
 layout: page
-title: Predictive AI
+title: Predictive AI in Healthcare
 permalink: /applications/predictiveai/
 ---
-
-## Predictive AI in Healthcare
 
 ![Breast Cancer Imaging](/BreastCancerImaging.jpeg)
 
