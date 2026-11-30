@@ -1,10 +1,8 @@
 ---
 layout: page
-title: Generative AI
+title: Generative AI in Healthcare
 permalink: /applications/generativeai/
 ---
-
-## Generative AI in Healthcare
 
 ![Generative AI ](/Abridge.jpg)
 
