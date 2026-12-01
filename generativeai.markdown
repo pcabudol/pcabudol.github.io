@@ -4,7 +4,7 @@ title: Generative AI in Healthcare
 permalink: /applications/generativeai/
 ---
 
-![Purpose of Abridge](/Abridge.jpg)
+![Purpose of Abridge](/images/Abridge.jpg)
 
 <sub>*Note*. From *Purpose of Abridge* [Photograph], by Crowfoot Village Family Practice, 2025, Facebook (<https://www.facebook.com/CVFPClinic/posts/cvfp-is-embracing-technology-and-innovation-to-make-health-care-more-patient-foc/1155304109928703/>)</sub>
 
