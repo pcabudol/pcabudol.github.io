@@ -28,6 +28,8 @@ permalink: /References/
 
 12. StudyLab24. (2026b, May 3). *Utilitarianism vs Deontology: Which Guides Better Decisions?* <https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>
 
-13. Sutherland Editorial. (2025, April 9). *Artificial Intelligence is Shaping the Future of Healthcare*. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
+13. Sutherland Editorial. (2025a). *Ai and Healthcare* [Photograph]. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
 
-14. TechVidvan Team. (n.d.). *Benefits of AI in Healthcare* [Photograph]. TechVidvan. <https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>
+14. Sutherland Editorial. (2025b, April 9). *Artificial Intelligence is Shaping the Future of Healthcare*. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
+
+15. TechVidvan Team. (n.d.). *Benefits of AI in Healthcare* [Photograph]. TechVidvan. <https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>
