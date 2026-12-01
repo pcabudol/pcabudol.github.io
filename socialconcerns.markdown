@@ -10,7 +10,6 @@ Another concern is algorithmic bias, as AI systems may produce less accurate res
 
 Additionally, overreliance on AI could affect medical professionals' independent judgment and the trust between doctors and patients.
 
-
 <div style="max-width:800px; margin:20px auto;">
   <iframe
     width="100%"
