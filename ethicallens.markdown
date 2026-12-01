@@ -5,8 +5,7 @@ permalink: /EthicalLens/
 ---
 
 ![Utilitarianism vs. Deontology]({{ '/Utilitarianism_Deontology.png' | relative_url }})
-
-[Image Source: StudyLab24](https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions)
+<sub>*Note.* From *Utilitarianism vs Deontology* by StudyLab24, 2026, StudyLab24 (<https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>)</sub>
 
 ## Utilitarianism
 From a utilitarian perspective, the implementation of AI in healthcare could be considered ethical if its overall benefits to society outweigh its potential harms.
