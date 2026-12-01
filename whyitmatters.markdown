@@ -4,7 +4,7 @@ title: Why It Matters
 permalink: /whyitmatters/
 ---
 
-![Benefits of AI in Healthcare](/BenefitsofAIhealthcare.webp)
+![Benefits of AI in Healthcare](/images/BenefitsofAIhealthcare.webp)
 
 <sub>*Note*. From *Benefits of AI in Healthcare* [Photograph], by TechVidvan Team, n.d., TechVidvan (<https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>)</sub>
 
