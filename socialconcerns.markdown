@@ -9,3 +9,7 @@ AI in healthcare can improve patient care, reduce costs, and make medical servic
 Another concern is algorithmic bias, as AI systems may produce less accurate results if their training data does not adequately represent different populations. There are also questions about patient privacy, government regulation, and who should be held responsible when AI makes mistakes.
 
 Additionally, overreliance on AI could affect medical professionals' independent judgment and the trust between doctors and patients.
+
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/02dc85c9-3022-4bff-b4ef-4457ed3624b2" />
+
