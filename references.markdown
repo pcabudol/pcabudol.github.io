@@ -6,7 +6,7 @@ permalink: /References/
 
 1. Abridge. (n.d.). *Enterprise-Grade Clinical AI for Healthcare*. <https://www.abridge.com/>
 
-2. Ai Jumble. (2023, June 23).  *Abridge: Transforming Healthcare Conversations using Intelligent Medical Conversation AI*. YouTube. <https://www.youtube.com/watch?v=qfBo-EES5-Q>
+2. AI Jumble. (2023, June 23).  *Abridge: Transforming Healthcare Conversations using Intelligent Medical Conversation AI*. YouTube. <https://www.youtube.com/watch?v=qfBo-EES5-Q>
 
 3. Golvala, K. (2025, October 14). *How the biggest health systems in CT are using AI in patient care*. CT Mirror. <https://ctmirror.org/2025/10/14/yale-new-haven-health-hartford-healthcare-ai-abridge/>
 
