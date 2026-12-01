@@ -4,7 +4,7 @@ title: Ethical Lens
 permalink: /EthicalLens/
 ---
 
-![Utilitarianism vs Deontology](/Utilitarianism_Deontology.png)
+![Utilitarianism vs Deontology](/images/Utilitarianism_Deontology.png)
 <sub>*Note*. From *Utilitarianism vs Deontology* [Photograph], by StudyLab24, 2026a, StudyLab24 (<https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>)</sub>
 
 ## Utilitarianism
