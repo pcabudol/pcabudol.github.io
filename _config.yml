@@ -39,7 +39,8 @@ header_pages:
   - whyitmatters.markdown
   - predictiveai.markdown
   - generativeai.markdown
-  - ethics.markdown
+  - miraiethicallens.markdown
+  - abridgeethicallens.markdown
   - socialconcerns.markdown
   - reccomendations.markdown
   - references.markdown
