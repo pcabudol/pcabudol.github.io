@@ -1,8 +1,7 @@
-
 ---
 layout: page
 title: Recommendations
-permalink: /recommendations/
+permalink: /Recommendations/
 ---
 
 ## Recommendations for Mirai
