@@ -39,3 +39,6 @@ permalink: /References/
 17. Sutherland Editorial. (2025b, April 9). *Artificial Intelligence is Shaping the Future of Healthcare*. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
 
 18. TechVidvan Team. (n.d.). *Benefits of AI in Healthcare* [Photograph]. TechVidvan. <https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>
+
+19. Mattler, M. (2023, September 26). *UPMC in Central Pa. uses AI-based solution to reduce physician burnout, improve patient care.* [UPMC](https://inside.upmc.com/upmc-in-central-pa-uses-ai-based-solution-to-reduce-physician-burnout-improve-patient-care/)
+
