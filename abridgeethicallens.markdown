@@ -1,23 +1,17 @@
 ---
 layout: page
-title: Abridge Ethical Lens Analysis 
+title: Ethical Analysis of Abridge's Implementation at UPMC (2023)
 permalink: /abridgeethicallens/
 ---
 
 ## Utilitarianism 
-From a utilitarian perspective, Abridge could be considered ethical if its benefits to patients and healthcare professionals 
-outweigh its potential risks. By automating clinical documentation, Abridge can reduce administrative workloads, help prevent 
-physician burnout, and allow medical professionals to spend more time focusing on patient care. However, inaccurate medical notes or 
-patient privacy breaches could cause serious harm. If these risks are not properly addressed, the negative consequences could outweigh the 
-benefits of using the technology. Therefore, Abridge's overall value depends on how effectively it improves healthcare while minimizing potential harm to patients. 
+From a utilitarian perspective, UPMC's implementation of Abridge could be considered ethical because of its potential benefits to both patients and healthcare professionals. Within the first three weeks, more than 2,000 patient recordings were collected, and physicians using the platform saved an average of two hours per day. This allowed them to spend more time focusing on patient care instead of completing medical documentation.
+
+However, these benefits must be weighed against potential risks. If Abridge generates inaccurate medical notes or fails to protect sensitive patient information, patients could experience harm. From this perspective, using Abridge is ethically justified only if its overall benefits outweigh these potential consequences.
 
 ## Deontology 
-From a deontological perspective, Abridge raises questions about the ethical responsibilities of healthcare providers and technology 
-developers. Patients have a right to privacy and should understand how their medical conversations are recorded and how their information 
-is used. Healthcare providers also have a responsibility to ensure that AI-generated notes are accurate before adding them to medical records. 
-Even if Abridge saves time and improves hospital efficiency, these benefits should not come at the expense of patient privacy, informed consent, or safety. 
+From a deontological perspective, UPMC has an ethical responsibility to respect patients' rights and protect their personal health information, regardless of the improvements in efficiency.
 
-## Overall Ethical Consideration 
-Both ethical perspectives show that Abridge has the potential to improve healthcare, but its implementation 
-must prioritize patient well-being. While utilitarianism focuses on balancing the overall benefits and harms, deontology emphasizes the 
-responsibilities and rights that must be respected regardless of the outcome.
+Since Abridge records conversations between patients and physicians, patients should be informed about the recording process and how their information will be used. Healthcare providers also have a responsibility to protect patient privacy and review AI-generated notes for accuracy before adding them to medical records.
+
+Even though physicians saved an average of two hours per day, improving efficiency does not remove their responsibility to protect patients from unnecessary harm. Patient consent, privacy, and safety should remain priorities when implementing this technology.
