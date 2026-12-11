@@ -22,23 +22,22 @@ permalink: /References/
 
 9. Kaiser Permanente. (2024, August 14). *Kaiser Permanente improves member experience with AI-enabled clinical technology*. <https://about.kaiserpermanente.org/news/press-release-archive/kaiser-permanente-improves-member-experience-with-ai-enabled-clinical-technology>
 
-10. MIT CSAIL. (2026, May 6).  *This AI Model Predicts Breast Cancer Years Before Humans*. YouTube. <https://www.youtube.com/watch?v=FcYt5ETYV6E>
+10. Mattler, M. (2023, September 26). *UPMC in Central Pa. Uses AI-based Solution to Reduce Physician Burnout, Improve Patient Care*. University of Pittsburgh Medical Center. <https://inside.upmc.com/upmc-in-central-pa-uses-ai-based-solution-to-reduce-physician-burnout-improve-patient-care/>
 
-11. MIT Jameel Clinic. (2024, July 17). *MIRAI*. <https://jclinic.mit.edu/mirai/>
+11. MIT CSAIL. (2026, May 6).  *This AI Model Predicts Breast Cancer Years Before Humans*. YouTube. <https://www.youtube.com/watch?v=FcYt5ETYV6E>
 
-12. Molloy-Brookes, D. (2025, August 27). *The rise of adaptive AI in healthcare: balancing innovation with patient safety*. Life Sciences Week. <https://lifesciencesweek.co.uk/the-rise-of-adaptive-ai-in-healthcare-balancing-innovation-with-patient-safety/>
+12. MIT Jameel Clinic. (2024, July 17). *MIRAI*. <https://jclinic.mit.edu/mirai/>
 
-13. Olsen, E. (2024, August 15). *Kaiser Permanente rolls out Abridge’s AI documentation tool*. Healthcare Dive. <https://www.healthcaredive.com/news/kaiser-permanente-abridge-ai-clinical-documentation-rollout/724311/>
+13. Molloy-Brookes, D. (2025, August 27). *The rise of adaptive AI in healthcare: balancing innovation with patient safety*. Life Sciences Week. <https://lifesciencesweek.co.uk/the-rise-of-adaptive-ai-in-healthcare-balancing-innovation-with-patient-safety/>
 
-14. StudyLab24. (2026a). *Utilitarianism vs Deontology* [Photograph]. StudyLab24. <https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>
+14. Olsen, E. (2024, August 15). *Kaiser Permanente rolls out Abridge’s AI documentation tool*. Healthcare Dive. <https://www.healthcaredive.com/news/kaiser-permanente-abridge-ai-clinical-documentation-rollout/724311/>
 
-15. StudyLab24. (2026b, May 3). *Utilitarianism vs Deontology: Which Guides Better Decisions?* <https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>
+15. StudyLab24. (2026a). *Utilitarianism vs Deontology* [Photograph]. StudyLab24. <https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>
 
-16. Sutherland Editorial. (2025a). *AI and Healthcare* [Photograph]. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
+16. StudyLab24. (2026b, May 3). *Utilitarianism vs Deontology: Which Guides Better Decisions?* <https://www.studylab24.com/study-material/utilitarianism-vs-deontology-better-decisions>
 
-17. Sutherland Editorial. (2025b, April 9). *Artificial Intelligence is Shaping the Future of Healthcare*. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
+17. Sutherland Editorial. (2025a). *AI and Healthcare* [Photograph]. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
 
-18. TechVidvan Team. (n.d.). *Benefits of AI in Healthcare* [Photograph]. TechVidvan. <https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>
+18. Sutherland Editorial. (2025b, April 9). *Artificial Intelligence is Shaping the Future of Healthcare*. Sutherland. <https://www.sutherlandglobal.com/insights/blog/ai-in-healthcare-transforming-patient-care>
 
-19. Mattler, M. (2023, September 26). *UPMC in Central Pa. uses AI-based solution to reduce physician burnout, improve patient care.* [UPMC](https://inside.upmc.com/upmc-in-central-pa-uses-ai-based-solution-to-reduce-physician-burnout-improve-patient-care/)
-
+19. TechVidvan Team. (n.d.). *Benefits of AI in Healthcare* [Photograph]. TechVidvan. <https://techvidvan.com/tutorials/top-8-applications-of-artificial-intelligence-in-healthcare/>
